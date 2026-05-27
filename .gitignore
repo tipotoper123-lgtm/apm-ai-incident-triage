@@ -1,0 +1,11 @@
+__pycache__/
+pycache/
+.venv/
+.env
+*.pyc
+
+# Дополнительно для локальных БД и системных файлов
+*.db
+*.sqlite3
+.DS_Store
+Thumbs.db

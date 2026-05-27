@@ -1,0 +1,50 @@
+[
+  {
+    "incident_id": "INC-2026-0001",
+    "source_system": "Datadog",
+    "service": "payment-gateway",
+    "region": "eu-central",
+    "metric_name": "payment_success_rate",
+    "metric_value": 82.4,
+    "threshold": 95.0,
+    "duration_min": 18,
+    "payment_volume_per_min": 920,
+    "estimated_failed_payments": 2920,
+    "error_rate_pct": 14.2,
+    "chargeback_spike_pct": 1.1,
+    "ticket_context": "Резкий рост ошибок 5xx после релиза адаптера Acquirer-X",
+    "tags": ["payments", "api", "release"]
+  },
+  {
+    "incident_id": "INC-2026-0002",
+    "source_system": "Prometheus",
+    "service": "fraud-checker",
+    "region": "eu-west",
+    "metric_name": "latency_p95_ms",
+    "metric_value": 1450,
+    "threshold": 900,
+    "duration_min": 26,
+    "payment_volume_per_min": 480,
+    "estimated_failed_payments": 410,
+    "error_rate_pct": 3.4,
+    "chargeback_spike_pct": 3.7,
+    "ticket_context": "Проверка антифрода отвечает медленно, отклонения по SLA подтверждены",
+    "tags": ["fraud", "latency", "sla"]
+  },
+  {
+    "incident_id": "INC-2026-0003",
+    "source_system": "Grafana Alerting",
+    "service": "refund-processor",
+    "region": "us-east",
+    "metric_name": "queue_backlog",
+    "metric_value": 9100,
+    "threshold": 6000,
+    "duration_min": 47,
+    "payment_volume_per_min": 130,
+    "estimated_failed_payments": 0,
+    "error_rate_pct": 0.6,
+    "chargeback_spike_pct": 0.2,
+    "ticket_context": "Очередь возвратов растет, но платежи в авторизации не деградируют",
+    "tags": ["refunds", "backlog", "operations"]
+  }
+]
